@@ -1,3 +1,5 @@
+> 코드로 관리 되지 않고 secret등 임의로 설정해야 하는 작업
+
 # Environments
 - parameter store로 secret 값을 관리 하고 있다.
 - 배포전 parameter store에 push 해줘야 한다. 
