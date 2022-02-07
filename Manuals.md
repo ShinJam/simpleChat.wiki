@@ -51,3 +51,11 @@ $ chmod 400 ~/.ssh/kuve-ec2.pem
 <img src="https://user-images.githubusercontent.com/38058085/152820091-36256cd6-7a1a-4b8c-baf3-26bd3ed33a99.png">
 <img src="https://user-images.githubusercontent.com/38058085/152820202-4ae9bcb1-bbcb-48d1-afad-dd235440ac5f.png">
 <img src="https://user-images.githubusercontent.com/38058085/152820272-bf723b86-b057-4bc1-a588-22b2b241ed32.png">
+
+# Terraform
+- cloud로 build하게 하는 git action이 있지만 varaibles를 일일이 기입해야 하는 번거로움이 있다.
+- remote가 아닌 local에서 apply
+```
+$ cd terraform
+$ teeraform apply
+```
