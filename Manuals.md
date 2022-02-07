@@ -10,6 +10,14 @@ $ make ecr-login
 $ make fabric overwrite=1 
 ```
 
+# Migrations
+- 배포하기 전에 터널링을 통해 mitration 수행
+```bash
+$ cd backend
+$ ssh -nNT -L 5432:{RDS ENDPOINT}:5432 kuve-bastion
+$ make migrate.up
+```
+
 # SSH
 - pem 하나로 인증하고 있다.
 ## Hostname 설정
