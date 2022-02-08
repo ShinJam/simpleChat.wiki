@@ -18,6 +18,18 @@ $ ssh -nNT -L 5432:{RDS ENDPOINT}:5432 kuve-bastion
 $ make migrate.up
 ```
 
+# Deploy k8s
+- terraform apply 하면 cluster.yaml 파일이 생성 된다.
+- `eksctl create cluster -f cluster.yaml` 하여 eks provisioning(cloudformation이 생성됨)
+- yaml 파일 apply
+    ```
+    $ cd deployment
+    $ kubectl apply -f k8s/backend-secret-v1.yaml
+    $ kubectl apply -f k8s/backend-configmap-v1.yaml
+    $ kubectl apply -f k8s/backend-deploy.yaml
+    $  kubectl apply -f k8s/backend-service.yaml
+    ```
+
 # SSH
 - pem 하나로 인증하고 있다.
 ## Hostname 설정
