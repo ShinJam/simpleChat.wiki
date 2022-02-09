@@ -27,7 +27,9 @@ $ make migrate.up
     $ kubectl apply -f k8s/backend-secret-v1.yaml
     $ kubectl apply -f k8s/backend-configmap-v1.yaml
     $ kubectl apply -f k8s/backend-deploy.yaml
-    $  kubectl apply -f k8s/backend-service.yaml
+    $ kubectl apply -f k8s/backend-service.yaml
+    $ kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
+    $ kubectl apply -f k8s/backend-hpa.yaml
     ```
 
 # SSH
