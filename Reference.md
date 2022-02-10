@@ -100,3 +100,21 @@
 - [github-actions-golang](https://github.com/mvdan/github-actions-golang)
 
 </details>
+
+# ✔️ Terraform
+<details>
+    <summary>내용 보기</summary>
+
+## go-json memory issue
+- [Can't build package: "signal: killed"](https://github.com/blevesearch/segment/issues/5)
+
+## Security Group 이 안지워는 문제
+- [AWS security groups not being destroyed #2445](https://github.com/hashicorp/terraform-provider-aws/issues/2445)
+- https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/master/main.tf#L36
+
+## install nodejs
+- [Fail to install nodejs 8 on CentOS 7](https://github.com/nodesource/distributions/issues/472)
+- [CentOS7 node.js 12.x 설치](https://zetawiki.com/wiki/CentOS7_node.js_12.x_%EC%84%A4%EC%B9%98)
+
+
+</details>
