@@ -27,6 +27,22 @@
 
 </details>
 
+# Vue
+<details>
+    <summary>내용 보기</summary>
+
+## Vue3
+- [Vue 3 변경점 정리: 무엇이 바뀌나요?](https://velog.io/@bluestragglr/Vue3-무엇이-바뀌나요)
+- [Vue 3 가볍게 훑어보기](https://joshua1988.github.io/web-development/vuejs/vue3-coming/)
+- [A Complete Guide to Vue Lifecycle Hooks - with Vue 3 Updates](https://learnvue.co/2020/12/how-to-use-lifecycle-hooks-in-vue3/#what-are-the-vue-lifecycle-hooks)
+
+## Navigation Guard
+- [Store undefined when accessing Vuex from VueRouter.beforeEach()](https://stackoverflow.com/a/48480278/12364975)
+- [Vue Router](https://next.router.vuejs.org/guide/advanced/navigation-guards.html#global-after-hooks)
+
+</details>
+
+
 # Go
 
 <details>
