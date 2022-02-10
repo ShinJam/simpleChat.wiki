@@ -6,7 +6,7 @@
 ## Redis
 그룹 채팅을 귀현하기 위해서는 그룹에 있는 모든 사람들에게 메세지를 전달해야 한다. 따라서 pub/sub을 할수 있고 가장 간단하고 이해가 편한 redis를 사용한다. kafka, RabbitMQ 등 다양한 메세징 솔루션들이 있다. 정확한 차이는 추후 더 알아봐야 한다.
 
-# 🏷️ Vue3
+# ✔️ Vue3
 ## v-for v-if 동시 사용
 v-for로 데이터를 조회하여 v-if조건 사용에 문제가 있었다.
 user list에서 현재 접속한 user을 제외하여 랜더링 하고 싶었으나 email이 없다고 undefined 에러가 났다.
@@ -53,7 +53,7 @@ usersList: computed(() => state.users.filter(user => user.email != state.current
 
 
 
-# 🏷️ Go
+# ✔️ Go
 
 ## Integration Test:Redis
 api 테스트 작성중 redis 연결을 mock해야 하는 문제 발생
@@ -78,7 +78,7 @@ updated_at이 nullable인데 User 모델에서 nullable하지 않은 type을 받
 sql.NullString 타입으로 바꿔줄 수 있지만 잘 사용되지 않는 필드고 편리한 방법으로 포인터를 사용하여 해결했다. 이 방법은 nil-safeness를 포기하는 방법이다.
 
 
-# 🏷️ Nginx
+# ✔️ Nginx
 ## WebSocket Proxy
 reverse proxy를 사용한다면 socket 통신을 위해 설정을 해줘야 한다.
 ```
@@ -93,7 +93,7 @@ reverse proxy를 사용한다면 socket 통신을 위해 설정을 해줘야 한
 - 연결을 닫지않고 연결 상태로 유지하도록 해야한다.
 ![websocket request](https://user-images.githubusercontent.com/38058085/149462229-eb6c95cf-8f10-41aa-87fd-9ad53aeea0e3.png)
 
-# 🏷️ Postgresql
+# ✔️ Postgresql
 ## User table 생성 불가
 user는 예약어기 때문에 user이름으로 table을 생성할 수 없다.
 따라서 schema를 생성하여 [schema안에서 table을 생성](https://stackoverflow.com/a/61137257/12364975)해준다.
