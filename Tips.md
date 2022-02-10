@@ -37,7 +37,7 @@ reference by: [Vue.js JWT Authentication with Vuex and Vue Router](https://www.b
 $ npm install --save vuex@4.0.1
 ```
 
-# ✔️ vite
+# ✔️ Vite
 ## env 설정
 .env파일에 키 앞에 `VITE_`가 붙어야 한다. 
 ```
