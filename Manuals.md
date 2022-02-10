@@ -20,17 +20,11 @@ $ make migrate.up
 
 # Deploy k8s
 - terraform apply 하면 cluster.yaml 파일이 생성 된다.
-- `eksctl create cluster -f cluster.yaml` 하여 eks provisioning(cloudformation이 생성됨)
-- yaml 파일 apply
-    ```
-    $ cd deployment
-    $ kubectl apply -f k8s/backend-secret-v1.yaml
-    $ kubectl apply -f k8s/backend-configmap-v1.yaml
-    $ kubectl apply -f k8s/backend-deploy.yaml
-    $ kubectl apply -f k8s/backend-service.yaml
-    $ kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
-    $ kubectl apply -f k8s/backend-hpa.yaml
-    ```
+- eks provisioning(cloudformation이 생성됨)
+  - `eksctl create cluster -f cluster.yaml`
+- jenkins role iam 추가
+  - `eksctl create iamidentitymapping --cluster  <clusterName> --region=<region> --arn <jenkins role> --group system:masters --username admin`
+
 
 # SSH
 - pem 하나로 인증하고 있다.
