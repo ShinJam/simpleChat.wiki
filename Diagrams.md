@@ -8,6 +8,10 @@
 * 메세지를 보내면 redis에서 publish 하게 되면서 채팅방에 메세지가 보이게 된다.
 <img src="https://user-images.githubusercontent.com/38058085/149257051-d4461d44-9010-4135-b935-8653c4336444.png" >
 
+# k8s
+<img src="https://user-images.githubusercontent.com/38058085/153378635-5feb2e52-93e4-4404-9c95-c490fc03414f.png">
+
+
 # System Design
 ## version 1
 ### AWS
