@@ -160,3 +160,36 @@ terraform은 sg가 아직 instance와 관련이 있을 때 삭제 시키지 않�
 - 해결:
   - `sudo rm -fv /etc/yum.repos.d/nodesource*`
   - `sudo yum clean all`
+
+# ✔️ Jenkins
+## docker permission error
+docker build permission 에러 발생
+```shell
+$ go build github.com/shinjam/simpleChat: copying /tmp/go-build4290285243/b001/exe/a.out: open simpleChat: permission denied
+```
+- docker 그룹에 jenkins 유저 추가
+```shell
+$ sudo usermod -aG docker jenkins
+```
+
+## sudo 권한 부여
+npm run build 할 때 dist 폴더가생기고 jenkins 유저는 폴더 생성 권한이 없는 문제
+- jenkins에 sudo 권한 부여
+```
+$ echo 'jenkins ALL=(ALL) NOPASSWD: ALL' | sudo tee -a /etc/sudoers
+```
+
+## Trigger Jenkins with GitHub Action
+테라폼 프로비저닝이 되고,기본적인 lint 검사 후 jenkins가 trigger 될수 있는 방법 모색
+1. [jenkiins-action](https://github.com/appleboy/jenkins-action) 사용
+action을 사용하면 간단하게 구현이 가능하지만 parameterized build가 불가능하다.
+2. curl로 webhook으로 trigger
+  ```shell
+  $ curl -X POST -u "user:젠킨스토큰" "http://myjenkins/path/to/my/job/buildWithParameters?GERRIT_REFNAME=feature/retry&goal=package"
+  ```
+  - plugin 설치: [Generic Webhook Trigger Plugin](https://plugins.jenkins.io/generic-webhook-trigger/)
+  - jenkins token 생성
+
+3. terraform job에대한 dependency를 위해 needs 키워드 사용
+4. 프로비저닝과 별개로 jenkins를 실행시키기위해 commit message 조건 추가
+  - workflow별로 dependency를 주고 싶어 workflow_run이라는 것을 찾았지만 [default 브랜치에서만 사용가능](https://github.community/t/on-workflow-run-does-not-work-for-me/128833)
