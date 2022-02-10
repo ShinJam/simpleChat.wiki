@@ -1,6 +1,6 @@
 > 코드로 관리 되지 않고 secret등 임의로 설정해야 하는 작업
 
-# Environments
+# ✔️ Environments
 - parameter store로 secret 값을 관리 하고 있다.
 - 배포전 parameter store에 push 해줘야 한다. 
 ```bash
@@ -10,7 +10,7 @@ $ make ecr-login
 $ make fabric overwrite=1 
 ```
 
-# Migrations
+# ✔️ Migrations
 - 배포하기 전에 터널링을 통해 mitration 수행
 ```bash
 $ cd backend
@@ -18,7 +18,7 @@ $ ssh -nNT -L 5432:{RDS ENDPOINT}:5432 kuve-bastion
 $ make migrate.up
 ```
 
-# Deploy k8s
+# ✔️ Deploy k8s
 - terraform apply 하면 cluster.yaml 파일이 생성 된다.
 - eks provisioning(cloudformation이 생성됨)
   - `eksctl create cluster -f cluster.yaml`
@@ -26,7 +26,7 @@ $ make migrate.up
   - `eksctl create iamidentitymapping --cluster  <clusterName> --region=<region> --arn <jenkins role> --group system:masters --username admin`
 
 
-# SSH
+# ✔️ SSH
 - pem 하나로 인증하고 있다.
 ## Hostname 설정
 - local 컴퓨터에서 bastion 접속을 용이하게 하기 위함
@@ -47,7 +47,7 @@ $ vi ~/.ssh/kuve-ec2.pem
 $ chmod 400 ~/.ssh/kuve-ec2.pem
 ```
 
-# Jenkins
+# ✔️ Jenkins
 ## plugin 추가 설치
 - SSH Agent Plugin
 - Slack Notification Plugin
@@ -68,7 +68,7 @@ $ chmod 400 ~/.ssh/kuve-ec2.pem
 <img src="https://user-images.githubusercontent.com/38058085/152820202-4ae9bcb1-bbcb-48d1-afad-dd235440ac5f.png">
 <img src="https://user-images.githubusercontent.com/38058085/152820272-bf723b86-b057-4bc1-a588-22b2b241ed32.png">
 
-# Terraform
+# ✔️ Terraform
 - cloud로 build하게 하는 git action이 있지만 varaibles를 일일이 기입해야 하는 번거로움이 있다.
 - remote가 아닌 local에서 apply
 ```
