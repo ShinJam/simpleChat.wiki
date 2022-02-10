@@ -99,3 +99,64 @@ user는 예약어기 때문에 user이름으로 table을 생성할 수 없다.
 따라서 schema를 생성하여 [schema안에서 table을 생성](https://stackoverflow.com/a/61137257/12364975)해준다.
 postgresql에서 schema는 namespace와 같다.
 
+# ✔️ Terraform
+## go-json memory issue
+
+jenkins 인스턴스에서 go build가 안되는 문제 발견
+```shell
+go build github.com/goccy/go-json: /usr/local/go/pkg/tool/linux_amd64/compile: signal: killed
+```
+찾아보니 go-json이 빠른대신에 메모리를 좀 차지 한다고 한다.
+t2.micro에서 t2.small로 변경하여 해결한다.
+
+
+## Jenkins ALB Health check
+
+```text
+Health checks failed with these code: [403]
+```
+bastion으로 jenkins 인스턴스에 들어가 jenkins 켜저 있는 것을 확인
+```shell
+$ netstat -nlp | grep 8080
+```
+- 원인: 로그인 하지 않아서 jenkins에서 403 반환했기 때문
+- 해결방법: health path를 /에서 /login으로 변경
+
+
+## Security Group 이 안지워는 문제
+
+```shell
+DependencyViolation: resource sg-12345678 has a dependent object
+        status code: 400, request id: abcdefg-dead-beef-dead-abcdefg123456
+```
+terraform은 sg가 아직 instance와 관련이 있을 때 삭제 시키지 않는다. instance를 먼저 지워야 하는데 ALB랑 물려서 삭제 되지 않는 것으로 보인다.
+근본적으로 terraform은 양방향 디펜턴를 지원하지 않는다. 따라서 근본적인 해결 방법은 없지만 아래와 같은 방법이 방편이 된다.
+
+- 해결방법: create_before_destroy 추가
+  create_before_destroy=true는 냅다 지우는 것이 아닌 지우기전에 새로운 리소스를 생성하고 지우게 한다는일옵션
+  ```terraform
+  resource "aws_security_group" "ex" {
+    name   = "some sg"
+    vpc_id = var.vpc_id
+
+    lifecycle {
+      create_before_destroy = true
+    }
+  }
+  ```
+  `terraform-aws-security-group`모듈을 사용하고 있기 때문에 use_name_prefix=true 를 해줘야 했다.
+
+
+## install nodejs
+`ami-0b1d3b1941f23c7d5` 에서 몇가지 에러 발생
+16 버전을 설치하기 위해선 libuv 버전이 안맞았고 14 버전을 설치 하자니 deltarpm이 없다는 에러 발생
+1. `Error: Delta RPMs disabled because /usr/bin/applydeltarpm not installed.`
+2. `Requires: libuv >= 1:1.42.0`
+- 해결:
+  1. yum install deltarpm 패키지 설치 후 14 버전 설치
+  2. ami 변경
+
+` No more mirrors to try.` 에러 발생 원인으로는 여러가지 버전의 node를 다운 받아서 나는 오류
+- 해결:
+  - `sudo rm -fv /etc/yum.repos.d/nodesource*`
+  - `sudo yum clean all`
