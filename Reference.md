@@ -116,5 +116,27 @@
 - [Fail to install nodejs 8 on CentOS 7](https://github.com/nodesource/distributions/issues/472)
 - [CentOS7 node.js 12.x 설치](https://zetawiki.com/wiki/CentOS7_node.js_12.x_%EC%84%A4%EC%B9%98)
 
+## curl status code 확인
+- [[Shell] curl로 호출하고 HTTP status code 확인하기](https://blog.leocat.kr/notes/2018/08/03/shell-fetch-http-status-code-from-curl-result)
+
+## instance 초기화
+- [How to pass multiple template files to user_Data variable in terraform](https://stackoverflow.com/a/62070854/12364975)
+- [terraform copy/upload files to aws ec2 instance](https://stackoverflow.com/a/62105461/12364975)
+- [Terraform Ansible Integration | Terraform Ansible AWS Example](https://www.youtube.com/watch?v=QxgJlJgGA0E&t=100s)
+- [Getting Started with cloud-init](https://www.youtube.com/watch?v=exeuvgPxd-E)
+
+## ssh tunneling
+- [SSH setup and tunneling via Bastion host](https://dev.to/aws-builders/ssh-setup-and-tunneling-via-bastion-host-3kcc)
+
+## api 요청만 접근 가능하게 하는 SG
+- [(AWS) Security Group에서 다른 Security Group을 참조하는 경우](https://perfectacle.github.io/2018/08/30/aws-security-group-reference-another-security-group/)
+- [Terraform으로 AWS Security Group 설정하기](https://rampart81.github.io/post/security_group_terraform/)
+
+## Permission denied (publickey).
+- [[AWS] EC2 접속용 SSH 키페어 분실 또는 손상 시 키 재생성 방법](http://blog.freezner.com/archives/2303)
+- [AWS EC2 authorized_key 삭제 문제 로 인한 접속 불가 해결](https://knphouse.tistory.com/102)
+- [EC2 keypair works in one instance but fails on other - Permission denied (publickey)](https://stackoverflow.com/questions/23068591/ec2-keypair-works-in-one-instance-but-fails-on-other-permission-denied-public)
+- [접속이 잘 되던 KeyPair가 갑자기 Permission Denied 된다](https://nara.dev/til/aws/sudden-accessdenied.html#%E1%84%8B%E1%85%B3%E1%86%BC%E1%84%80%E1%85%B3%E1%86%B8-%E1%84%8C%E1%85%A9%E1%84%8E%E1%85%B5-immediate-action)
+
 
 </details>
