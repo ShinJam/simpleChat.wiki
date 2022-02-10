@@ -4,4 +4,83 @@
 
 - [인앱 채팅 기획하기](https://brunch.co.kr/@eunbeecho/34)
 
+## 3rd Party API
+- [Twilio](https://www.twilio.com/docs/chat/rest)
+
+</details>
+
+# System Design
+<details>
+    <summary>내용 보기</summary>
+
+- [Building a simple Chat application with WebSockets in Go and Vue.js](https://www.whichdev.com/go-vuejs-chat/)
+- [design a chat system](https://systeminterview.com/design-a-chat-system.php)
+- [Ace the System Interview— Design a Chat Application](https://towardsdatascience.com/ace-the-system-interview-design-a-chat-application-3f34fd5b85d0)
+- [A Microservices-based Chat Backend – System Design](https://mmaresch.com/index.php/2020/01/15/a-microservices-based-chat-backend-system-design/)
+- [What I've learned from Signal server source code](https://softwaremill.com/what-ive-learned-from-signal-server-source-code/)
+- [실시간 댓글 개발기(part.1) – DAU 60만 Alex 댓글의 실시간 댓글을 위한 이벤트 기반 아키텍처](https://tech.kakao.com/2020/06/08/websocket-part1/)
+- [How to Make a Messaging App like WhatsApp, Telegram, Slack (Updated)](https://www.simform.com/blog/how-to-build-messaging-app-whatsapp-telegram-slack/)
+- [LINE LIVE 채팅 기능의 기반이 되는 아키텍처
+](https://engineering.linecorp.com/ko/blog/the-architecture-behind-chatting-on-line-live/)
+- [Making my Socket.io chat app production ready with Vue.js, DynamoDB, CodePipeline, and CodeBuild](https://medium.com/containers-on-aws/making-my-socket-io-chat-app-production-ready-with-vue-js-dynamodb-codepipeline-and-codebuild-e6cd24b4b79e)
+
+
+</details>
+
+# Go
+
+<details>
+    <summary>내용 보기</summary>
+
+### zero value
+- [Golang에서 nullable한 값 잘 처리하기](https://blog.billo.io/devposts/nil_for_go/)
+- [initialize string pointer in struct [duplicate]](https://stackoverflow.com/a/42594822/12364975)
+
+## Tests
+- [5 Testing Tips in Go](https://medium.com/star-gazers/5-testing-tips-in-go-3b7f79a546da)
+- [Golang의 test 이야기](https://sang5c.tistory.com/60)
+- [Understanding Unit and Integration Testing in Golang.](https://medium.com/@victorsteven/understanding-unit-and-integrationtesting-in-golang-ba60becb778d)
+- [Testing REST API in Go with Testify and Mockery](https://medium.com/nerd-for-tech/testing-rest-api-in-go-with-testify-and-mockery-c31ea2cc88f9)
+- [Testing database interactions using Go](https://romanyx90.medium.com/testing-database-interactions-using-go-d9512b6bb449)
+### SQL Test
+- [Mocking sqlx pkg for testing](https://github.com/jmoiron/sqlx/issues/204)
+- [Unit Test (SQL) in Golang](https://medium.com/easyread/unit-test-sql-in-golang-5af19075e68e))
+### Redis Test
+- [Unit Test (Redis) in Golang](https://medium.com/easyread/unit-test-redis-in-golang-c22b5589ea37)
+- [[golang] go-redis, redis-mock 사용법 및 예제(suite 사용법)](https://frozenpond.tistory.com/164)
+## GOPROXY
+- [Why GOPROXY Matters and Which to Pick](https://jfrog.com/blog/why-goproxy-matters-and-which-to-pick/)
+
+
+</details>
+
+
+# Database
+
+<details>
+    <summary>내용 보기</summary>
+
+## schema
+- [Cannot create a database table named 'user' in PostgreSQL](https://stackoverflow.com/questions/22256124/cannot-create-a-database-table-named-user-in-postgresql)
+- [PostgreSQL 데이터베이스 & 스키마](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=seuis398&logNo=70097173659)
+- [What is a PostgreSQL schema](What is a PostgreSQL schema)
+
+## naming convention
+- [How I Write SQL, Part 1: Naming Conventions](https://launchbylunch.com/posts/2014/Feb/16/sql-naming-conventions/)
+- [Table Naming Dilemma: Singular vs. Plural Names [closed]](https://stackoverflow.com/questions/338156/table-naming-dilemma-singular-vs-plural-names)
+
+
+</details>
+
+
+# Git Action
+
+<details>
+    <summary>내용 보기</summary>
+
+## CI
+- [카카오웹툰은 GitHub Actions를 어떻게 사용하고 있을까?](https://fe-developers.kakaoent.com/2022/220106-github-actions/)
+- [Using GitHub Actions with Go](https://blog.kowalczyk.info/article/8dd9c2c0413047c589a321b1ccba7129/using-github-actions-with-go.html)
+- [github-actions-golang](https://github.com/mvdan/github-actions-golang)
+
 </details>
