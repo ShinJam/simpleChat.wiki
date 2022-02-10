@@ -3,7 +3,7 @@
 - Messaging Architecture 구축(i.e. Redis, Kafka, RabbitMQ)
 - Go language
 
-# 🍔 Directories
+# 🍔 Skill Stack
 <img src="https://user-images.githubusercontent.com/38058085/153337700-e533ef34-dc13-4370-a427-a187c9f59f54.jpg">
 
 ## Frontend
