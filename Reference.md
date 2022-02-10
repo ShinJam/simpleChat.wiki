@@ -153,3 +153,13 @@
 
 
 </details>
+
+# ✔️ EKS
+<details>
+    <summary>내용 보기</summary>
+
+- [Creating and managing clusters](https://eksctl.io/usage/creating-and-managing-clusters/#creating-and-managing-clusters)
+- [Manage IAM users and roles](https://eksctl.io/usage/iam-identity-mappings/#manage-iam-users-and-roles)
+
+
+</details>
