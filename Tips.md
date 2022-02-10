@@ -1,9 +1,54 @@
-# Go
+# ✔️ Vue
+## alis 설정
+reference by : [`Vue3 - Vite` project alias src to @ not working](https://stackoverflow.com/questions/66043612/vue3-vite-project-alias-src-to-not-working)
+```
+// vite.config.js
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import path from 'path'
+
+export default defineConfig({
+  plugins: [vue()],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, './src'),
+    },
+  }
+})
+```
+### bootstrap
+reference by: [BootstrapVue 3](https://cdmoro.github.io/bootstrap-vue-3/getting-started/#bundlers)
+```
+$ npm i bootstrap bootstrap-vue-3 --save
+```
+
+### Auth
+reference by: [github.com/SinghDigamber/vue-login-signup-ui](https://github.com/SinghDigamber/vue-login-signup-ui)
+
+### request with axios
+```
+// https://www.npmjs.com/package/vue-axios
+$ npm install --save axios vue-axios
+```
+
+### vuex
+reference by: [Vue.js JWT Authentication with Vuex and Vue Router](https://www.bezkoder.com/jwt-vue-vuex-authentication/)
+```
+$ npm install --save vuex@4.0.1
+```
+
+# ✔️ vite
+## env 설정
+.env파일에 키 앞에 `VITE_`가 붙어야 한다. 
+```
+VITE_API_URL=...
+```
+
+# ✔️ Go
 ## build exclude directories
 go가 build 할 때 directory 앞에 _가 붙어있거나 testdata [디렉토리는 제외](https://github.com/golang/go/issues/30058#issuecomment-459888562)한다.
 
-
-# Database
+# ✔️ Database
 ### database namaing convention
 - table 이름
   - 소문자
@@ -18,7 +63,7 @@ go가 build 할 때 directory 앞에 _가 붙어있거나 testdata [디렉토리
 \dt schema1.* - schema1의 table 조회
 ```
 
-# Git actions
+# ✔️ Git actions
 ## CI
 - test code, vet, staticcheck, golint, commitlint action 구현
   - test와 와 vet이많이 느리다. #16
@@ -31,7 +76,7 @@ go가 build 할 때 directory 앞에 _가 붙어있거나 testdata [디렉토리
 
 
 
-# EKS
+# ✔️ EKS
 ## eksctl
 ### provisioning
 ```
