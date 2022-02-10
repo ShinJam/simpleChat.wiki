@@ -146,3 +146,13 @@ sg의 Source를 다른 sg를 갖는다면 그 sg을갖고 있는 요청만 받�
 ssh 접근시 denied 됐을 때 여러가지 이유가 있을 수 있지만 authorized_keys가 삭제돼 문제 발생.
 삭제된 이유로는 cloudinit 사용하면서 발생
 - 해결 방법1: 임으로 authorized_keys 추가
+
+# ✔️ Linux
+## commands
+- `getent group docker`: docker그룹의 user 확인
+- `id`: 현재 유저 정보
+- `chwon -R user:group dir`: dir를 recursive하게 user:group 변경
+- `sudo usermod -aG docker $USER`: docker 그룹에 현재 유저 추가
+- `gpasswd -d user2 sshgroup`: sshgroup에서 user2제거
+- `su --shell /bin/bash ks1`: ks1 유저로 새로운 shell 실행
+- `yum list installed jenkins`: jenkins 설치 확인
