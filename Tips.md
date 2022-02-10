@@ -91,16 +91,6 @@ $ eksctl delete cluster -f cluster.yaml
 $  eksctl create iamidentitymapping --cluster  <clusterName> --region=<region> --arn arn:aws:iam::123456:role/testing --group system:masters --username admin
 ```
 
-
-<details>
-    <summary>Reference</summary>
-
-- [Creating and managing clusters](https://eksctl.io/usage/creating-and-managing-clusters/#creating-and-managing-clusters)
-- [Manage IAM users and roles](https://eksctl.io/usage/iam-identity-mappings/#manage-iam-users-and-roles)
-
-
-</details>
-
 # ✔️ Terraform
 ## AWS resource 전체 삭제
 - install [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)
