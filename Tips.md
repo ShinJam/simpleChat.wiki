@@ -100,3 +100,49 @@ $  eksctl create iamidentitymapping --cluster  <clusterName> --region=<region> -
 
 
 </details>
+
+# ✔️ Terraform
+## AWS resource 전체 삭제
+- install [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)
+```shell
+$ brew install clude-nuke
+```
+- Excuetion
+```shell
+$ cloud-nuke aws --region ap-northeast-2 --exclude-resource-type iam
+```
+
+## curl status code 확인
+
+```shell
+$ curl -w " - status code: %{http_code}" http://localhost:8080
+```
+
+<details>
+    <summary>Reference</summary>
+
+- [[Shell] curl로 호출하고 HTTP status code 확인하기](https://blog.leocat.kr/notes/2018/08/03/shell-fetch-http-status-code-from-curl-result)
+
+</details>
+
+## instance 초기화
+인스턴스 생성후 패키지 설정등 초기화 방법에는 세가지 방법이 있다.
+1. Ansible
+2. run script
+3. [cloud-init](https://cloudinit.readthedocs.io/en/latest/)
+
+2번 방법을 사용하기위해 script를 만들고 [user_data](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance)에 넘겨줬다.
+
+## ssh tunneling
+
+```shell
+$ ssh -nNT -L {LCOAL_PORT}:{RDS_ENDPOINT}:{REMOTE_PORT} {HOSTNAME}
+```
+
+## api 요청만 접근 가능하게 하는 SG
+sg의 Source를 다른 sg를 갖는다면 그 sg을갖고 있는 요청만 받을 수 있다.
+
+## Permission denied (publickey).
+ssh 접근시 denied 됐을 때 여러가지 이유가 있을 수 있지만 authorized_keys가 삭제돼 문제 발생.
+삭제된 이유로는 cloudinit 사용하면서 발생
+- 해결 방법1: 임으로 authorized_keys 추가
