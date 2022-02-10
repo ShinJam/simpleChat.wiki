@@ -139,6 +139,7 @@
 - [접속이 잘 되던 KeyPair가 갑자기 Permission Denied 된다](https://nara.dev/til/aws/sudden-accessdenied.html#%E1%84%8B%E1%85%B3%E1%86%BC%E1%84%80%E1%85%B3%E1%86%B8-%E1%84%8C%E1%85%A9%E1%84%8E%E1%85%B5-immediate-action)
 ## s3
 - [Automate Vue Js deployment to AWS S3 bucket with CodeBuild](https://www.youtube.com/watch?v=j6I-VlyBfbo)
+- [[AWS 입문] AWS CLI 에서 S3 + CloudFront 로 Vue.js 웹페이지 배포하기](https://dev.classmethod.jp/articles/aws-cli-s3-cloudfront-kr/)
 
 </details>
 
