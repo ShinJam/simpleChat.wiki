@@ -137,6 +137,8 @@
 - [AWS EC2 authorized_key 삭제 문제 로 인한 접속 불가 해결](https://knphouse.tistory.com/102)
 - [EC2 keypair works in one instance but fails on other - Permission denied (publickey)](https://stackoverflow.com/questions/23068591/ec2-keypair-works-in-one-instance-but-fails-on-other-permission-denied-public)
 - [접속이 잘 되던 KeyPair가 갑자기 Permission Denied 된다](https://nara.dev/til/aws/sudden-accessdenied.html#%E1%84%8B%E1%85%B3%E1%86%BC%E1%84%80%E1%85%B3%E1%86%B8-%E1%84%8C%E1%85%A9%E1%84%8E%E1%85%B5-immediate-action)
+## s3
+- [Automate Vue Js deployment to AWS S3 bucket with CodeBuild](https://www.youtube.com/watch?v=j6I-VlyBfbo)
 
 </details>
 
