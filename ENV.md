@@ -1,9 +1,9 @@
-# Frontend
+# ✔️ Frontend
 ```
 VITE_API_URL={API_URL}
 ```
 
-# Backend
+# ✔️ Backend
 ```
 # Stage status to start server:
 #   - "dev", for start server without graceful shutdown
