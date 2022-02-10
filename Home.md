@@ -4,7 +4,7 @@
 - Go language
 
 # 🍔 Skill Stack
-<img src="https://user-images.githubusercontent.com/38058085/153337700-e533ef34-dc13-4370-a427-a187c9f59f54.jpg">
+<img src="https://user-images.githubusercontent.com/38058085/153376898-2ad2d477-f2ac-41d5-80c6-ae487e6a900c.jpg">
 
 ## ✔️ Frontend
 - Vue3를 사용한 UI 구성
