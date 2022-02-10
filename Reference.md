@@ -138,5 +138,18 @@
 - [EC2 keypair works in one instance but fails on other - Permission denied (publickey)](https://stackoverflow.com/questions/23068591/ec2-keypair-works-in-one-instance-but-fails-on-other-permission-denied-public)
 - [접속이 잘 되던 KeyPair가 갑자기 Permission Denied 된다](https://nara.dev/til/aws/sudden-accessdenied.html#%E1%84%8B%E1%85%B3%E1%86%BC%E1%84%80%E1%85%B3%E1%86%B8-%E1%84%8C%E1%85%A9%E1%84%8E%E1%85%B5-immediate-action)
 
+</details>
+
+# ✔️ Jenkins
+<details>
+    <summary>내용 보기</summary>
+
+## Trigger Jenkins with GitHub Action
+- [GitHub Action으로 Jenkins에 요청보내기](https://velog.io/@znftm97/GitHub-Action으로-Jenkins에-요청보내기)
+- [젠킨스 사용하여 자동 배포환경 만들기!](https://zuminternet.github.io/JENKINS-BUILD/)
+- [[Jenkins] curl로 파라미터 주면서 빌드 시작하는 방법](https://velog.io/@owljoa/190731-임시)
+- [How to put conditional job in need of another job in Github Action](https://stackoverflow.com/a/68952093/12364975)
+- [Jenkins Generic Webhook Trigger를 이용한 GitHub branch별 push event WebHook 설정](https://freedeveloper.tistory.com/464)
+
 
 </details>
