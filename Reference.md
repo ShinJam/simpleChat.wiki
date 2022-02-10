@@ -1,4 +1,4 @@
-# Planning
+# ✔️ Planning
 <details>
     <summary>내용 보기</summary>
 
@@ -27,7 +27,7 @@
 
 </details>
 
-# Vue
+# ✔️ Vue
 <details>
     <summary>내용 보기</summary>
 
@@ -43,7 +43,7 @@
 </details>
 
 
-# Go
+# ✔️ Go
 
 <details>
     <summary>내용 보기</summary>
@@ -71,7 +71,7 @@
 </details>
 
 
-# Database
+# ✔️ Database
 
 <details>
     <summary>내용 보기</summary>
@@ -89,7 +89,7 @@
 </details>
 
 
-# Git Action
+# ✔️ Git Action
 
 <details>
     <summary>내용 보기</summary>
