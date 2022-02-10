@@ -28,7 +28,7 @@ DATABASE_URL=postgres://{DB_USER}:{DB_PASSWORD}@{DB_HOST}/{DB_NAME}?sslmode=disa
 REDIS_DB_NUMBER=0
 REDIS_URL={REDIS_HOST}
 ```
-# Terraform
+# ✔️ Terraform
 ```
 environment = "staging"
 # provider
