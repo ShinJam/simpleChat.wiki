@@ -9,7 +9,7 @@
 
 </details>
 
-# System Design
+# ✔️ System Design
 <details>
     <summary>내용 보기</summary>
 
